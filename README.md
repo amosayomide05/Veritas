@@ -1,6 +1,6 @@
 # VERITAS
 
-[A pattern recognition system designed to analyze text and determine the probability of it being AI-generated.](https://github.com/amosayomide05/Veritas/)
+A pattern recognition system designed to analyze text and determine the probability of it being AI-generated.
 
 ## Features
 
